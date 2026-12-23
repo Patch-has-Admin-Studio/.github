@@ -14,7 +14,7 @@ My employee added international diplomacy, dynasties and space travel. I’m mos
 
 [Pitch one small change](https://github.com/Patch-has-Admin-Studio/GlobeSim/issues/new). Please include the part where you think it might go terribly wrong.
 
-[YouTube](https://www.youtube.com/@PatchHasAdmin) · [TikTok](https://www.tiktok.com/@patchhasadmin)
+[YouTube](https://www.youtube.com/@PatchHasAdmin) · [TikTok](https://www.tiktok.com/@patch.has.admin)
 
 ---
 
